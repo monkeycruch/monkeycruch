@@ -1,23 +1,46 @@
 # Ronny Yeap
 
-My background is in Computer Engineering Technology at New York City College of Technology (City Tech), CUNY. My projects span embedded C++, electromechanical prototyping, and Python data systems. I’m currently working on an irrigation capstone.
+**Computer Engineering Technology | Embedded Systems | Hardware & Software Integration**
 
-## Selected projects
+I am completing my B.Tech. in Computer Engineering Technology at New York City College of Technology (City Tech), CUNY. My projects span embedded C++, electromechanical prototyping, digital systems, and Python data systems.
 
-### [CityPulse AI](https://github.com/monkeycruch/CityPulseAI-CityTech-)
+## Technical skills
 
-I co-developed this academic research prototype with Mohammed Imad, with mentorship from Prof. Benito Mendoza-Garcia. It uses deterministic scoring to help reviewers trace the priority of NYC 311 road and sidewalk reports while tracking hazard and emergency flags independently.
+- **Embedded systems:** STM32, Arduino, C/C++, sensors, motor control
+- **Digital systems:** FPGA, Verilog, finite-state machines
+- **Software and data:** Python, SQL, MATLAB, FastAPI
+- **Engineering tools:** Git, Docker, Quartus, ModelSim, Fritzing
 
-My later contributions include the standalone ingestion and scoring pipeline, reproducible offline evaluation, and the read-only FastAPI dashboard. I also prepared the synthetic demo for isolated Docker deployment.
+## Featured projects
 
-### [STM32 Traffic Light Controller](https://github.com/monkeycruch/STM32-Traffic-Light-Controller)
+### CityPulse AI
 
-I developed this classroom prototype on an ST Nucleo board in Mbed C++. I implemented a timed finite-state machine, added an LCD to show the active phase and countdown, and extended the prototype with pedestrian requests and vehicle inputs.
+An academic research prototype for reviewing NYC infrastructure reports, originally developed with Mohammed Imad under the mentorship of Prof. Benito Mendoza-Garcia.
 
-### [Arduino Arcade Claw Machine](https://github.com/monkeycruch/Arduino-Arcade-Claw-Machine)
+My subsequent contributions include the standalone NYC 311 ingestion pipeline, deterministic priority scoring, reproducible offline evaluation, read-only FastAPI dashboard and isolated synthetic Docker deployment.
 
-Yusuf Smaili and I built this electromechanical prototype around an Arduino Mega 2560. It combines joystick-controlled gantry motion with a timed lift and servo-gripper sequence. The project documentation covers the original hardware, firmware, and the belt and lift problems we observed during the build.
+- Processed 6,156 historical reports, with 5,283 eligible for scoring and 873 exclusions retained with reasons.
+- Passed 89 application regression tests at the deployed checkpoint.
+- Published a synthetic-only interactive demonstration on Render. The public demo uses fictional reports, not the historical research records.
 
-### Irrigation capstone · In progress
+[Live Demo](https://citypulse-ai-demo.onrender.com/) | [Source Code](https://github.com/monkeycruch/CityPulseAI-CityTech-/tree/feature/data-pipeline-v2) | [Portfolio Case Study](https://github.com/monkeycruch/CityPulseAI-CityTech-/blob/feature/data-pipeline-v2/docs/portfolio.md)
 
-I’m working on an irrigation system for my Computer Engineering Technology capstone.
+### STM32 Traffic Light Controller
+
+I developed this classroom prototype on an ST Nucleo board in Mbed C++. It implements a timed finite-state machine, LCD phase and countdown diagnostics, pedestrian requests and vehicle inputs.
+
+[View Project](https://github.com/monkeycruch/STM32-Traffic-Light-Controller)
+
+### Arduino Arcade Claw Machine
+
+Yusuf Smaili and I built this electromechanical prototype around an Arduino Mega 2560. It combines joystick-controlled gantry motion, DC motor drivers, a timed lift and servo-operated gripper. The project documentation records the original hardware, firmware and mechanical limitations.
+
+[View Project](https://github.com/monkeycruch/Arduino-Arcade-Claw-Machine)
+
+### Smart Drip Irrigation System — In Progress
+
+My senior capstone focuses on automated irrigation using an STM32 NUCLEO-L476RG, soil moisture sensing, pump control and OLED monitoring.
+
+## Career interests
+
+Embedded systems · Firmware engineering · Hardware testing and validation · Systems integration · Electronics · Transportation technology
